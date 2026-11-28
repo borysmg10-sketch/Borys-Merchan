@@ -1,0 +1,6 @@
+{
+  "name": "ElectroHogar — Tienda de Electrodomésticos",
+  "description": "Tienda en línea de electrodomésticos con seguimiento de entregas en vivo, pago seguro y gestión directa de garantías y devoluciones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

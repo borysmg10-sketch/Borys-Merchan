@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "secondary": "#9e4200", "on-primary-fixed-variant": "#00429c", "tertiary-container": "#00573a", "primary-container": "#0d47a1", "on-secondary": "#ffffff", "on-primary": "#ffffff", "surface-container-highest": "#d8e3fb", "secondary-fixed": "#ffdbcb", "on-background": "#111c2d", "inverse-on-surface": "#ecf1ff", "primary-fixed-dim": "#b0c6ff", "on-secondary-fixed": "#341100", "surface-container-high": "#dee8ff", "on-primary-fixed": "#001945", "primary": "#003178", "on-secondary-fixed-variant": "#793100", "surface-container": "#e7eeff", "on-tertiary-fixed-variant": "#005236", "background": "#f9f9ff", "surface-bright": "#f9f9ff", "tertiary": "#003d28", "on-tertiary": "#ffffff", "surface-container-lowest": "#ffffff", "on-tertiary-container": "#40d399", "tertiary-fixed": "#6ffbbe", "on-surface-variant": "#434652", "on-error": "#ffffff", "primary-fixed": "#d9e2ff", "on-primary-container": "#a1bbff", "surface-container-low": "#f0f3ff", "surface-dim": "#cfdaf2", "secondary-container": "#fb6d00", "on-secondary-container": "#562100", "tertiary-fixed-dim": "#4edea3", "surface-variant": "#d8e3fb", "inverse-surface": "#263143", "error": "#ba1a1a", "outline-variant": "#c3c6d4", "inverse-primary": "#b0c6ff", "error-container": "#ffdad6", "on-error-container": "#93000a", "on-surface": "#111c2d", "surface-tint": "#2b5bb5", "secondary-fixed-dim": "#ffb691", "outline": "#737783", "surface": "#f9f9ff", "on-tertiary-fixed": "#002113" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin": "1rem", "space-lg": "1.5rem", "gutter": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin-compact": "0.75rem", "space-md": "1rem", "space-xl": "2rem", "gutter-sm": "0.75rem" }, fontFamily: { "title-sm": ["Inter"], "headline-xl": ["Inter"], "label-sm": ["Inter"], "headline-sm": ["Inter"], "label-lg": ["Inter"], "body-md": ["Inter"], "body-lg": ["Inter"], "label-md": ["Inter"], "title-md": ["Inter"], "headline-lg": ["Inter"], "body-sm": ["Inter"] }, fontSize: { "title-sm": ["14px", { "lineHeight": "20px", "fontWeight": "600" }], "headline-xl": ["30px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-md": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "body-lg": ["15px", { "lineHeight": "22px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "title-md": ["16px", { "lineHeight": "22px", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "30px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }] } } } };</script><style>@layer base { html, body { width: 100vw; margin: 0; padding: 0; min-height: 100%; } body { overscroll-behavior-y: none; -webkit-tap-highlight-color: transparent; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="flex items-center justify-between px-margin h-6 text-on-surface font-label-md text-label-md select-none"><span class="font-medium tracking-tight">09:41</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[15px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[15px]">wifi</span><span class="material-symbols-outlined text-[16px]">battery_full</span></div></div><div class="h-14 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><img alt="ElectroHogar Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrDiDMelJO9vSu1kXcbyJCdUgrnbWFCGrwPCTPgMJ8-kfMViZ-FhD_P0_dKYHWznpKCyDhPakrE5rw5FtD7SfdFGZD8Gm9GU4Vrow2aHahpWbR09w_vokoPU6vfJ6GdlrJFK6Bn0HqhlZcvfZ5ZvQgsIQbK7ir2hu9xAGGlHVUAJbewXQCJdgRxPhQmOB1bzQXOsMYU_-q-epdjDz37-UofvwJgd704sE_OmILWVwoubTw"/><div class="flex flex-col min-w-0"><span class="font-title-md text-title-md text-primary leading-none truncate">ElectroHogar</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Garantías Y Soporte</span></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><button class="w-11 h-11 flex items-center justify-center text-on-surface-variant rounded-full active:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><button class="w-11 h-11 flex items-center justify-center rounded-full active:bg-surface-container-high transition-colors"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8eRvCQkepfMwHw3NsVjFo2h5QkjlO_NxNXiqcKp6MEhc2DV74RrFdIVvq_hsD-TkoLRRFxpYwD-2Ktze4QLgkFUvSp04hYMNcQfFZxaCmhuC-5lnFvulCja7PrlmfNM-6qEIo1k2-jz_uY6_1RbONaj6NRxWokNybIF6hyM0DOJ8yrKaFDLUqLJIhip11YE-thyQZAjZnfGG1n8oLDXzgRgHsCN8zTSc4SMiJxCc2"/></button></div></div></header><main class="flex-1 w-full bg-surface pt-20 pb-20 px-margin flex flex-col"><div class="flex flex-col w-full pb-8 space-y-5">
+<!-- Friendly Reassurance Banner -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-high p-4 shadow-sm">
+<div class="relative z-10 flex items-start gap-3">
+<div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-primary text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Respaldo Oficial</span>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold leading-tight">Centro de Soporte y Devoluciones</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-snug">
+          Tu tranquilidad está 100% garantizada. Gestiona recambios por daño en envío, fallas técnicas certificadas o retracto de compra sin fricciones.
+        </p>
+</div>
+</div>
+<div class="mt-3 flex items-center justify-between pt-2">
+<div class="flex items-center gap-1.5 text-tertiary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="font-label-md text-label-md font-medium">Garantía Directa de Fábrica</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold bg-primary-fixed px-2.5 py-0.5 rounded-full">Respuesta en &lt; 24h</span>
+</div>
+</div>
+<!-- Quick Action Request Cards -->
+<div class="flex flex-col space-y-2">
+<div class="flex items-center justify-between px-0.5">
+<h3 class="font-title-sm text-title-sm text-on-surface font-bold">¿Qué necesitas gestionar hoy?</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Selección rápida</span>
+</div>
+<div class="grid grid-cols-1 gap-2.5">
+<!-- Card A: Daño en Transporte -->
+<button class="quick-card text-left transition-all w-full rounded-xl bg-surface-container-lowest p-3.5 shadow-sm active:scale-[0.99] flex items-center justify-between" id="card-danio" onclick="selectQuickType('danio')" type="button">
+<div class="flex items-center gap-3 min-w-0">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-error-container text-on-error-container">
+<span class="material-symbols-outlined text-[26px]">cloud_download</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Producto Dañado o Golpeado</span>
+<span class="rounded bg-error-container text-on-error-container px-1.5 py-0.2 font-label-sm text-label-sm font-semibold">Urgente</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Reporte físico en entrega para cambio express en 24h</p>
+</div>
+</div>
+<div class="h-6 w-6 rounded-full flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</div>
+</button>
+<!-- Card B: Falla Técnica -->
+<button class="quick-card text-left transition-all w-full rounded-xl bg-surface-container-lowest p-3.5 shadow-sm active:scale-[0.99] flex items-center justify-between" id="card-garantia" onclick="selectQuickType('garantia')" type="button">
+<div class="flex items-center gap-3 min-w-0">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary-fixed text-primary font-bold">
+<span class="material-symbols-outlined text-[26px]">home_repair_service</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Falla Técnica o Garantía</span>
+<span class="rounded bg-surface-container-high text-primary px-1.5 py-0.2 font-label-sm text-label-sm font-semibold">A Domicilio</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Visita de técnico oficial certificado sin costo</p>
+</div>
+</div>
+<div class="h-6 w-6 rounded-full flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</div>
+</button>
+<!-- Card C: Devolución / Retracto -->
+<button class="quick-card text-left transition-all w-full rounded-xl bg-surface-container-lowest p-3.5 shadow-sm active:scale-[0.99] flex items-center justify-between" id="card-retracto" onclick="selectQuickType('retracto')" type="button">
+<div class="flex items-center gap-3 min-w-0">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-surface-container-highest text-on-surface-variant">
+<span class="material-symbols-outlined text-[26px]">swap_horizontal_circle</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Devolución o Cambio (Retracto)</span>
+<span class="rounded bg-surface-container text-on-surface-variant px-1.5 py-0.2 font-label-sm text-label-sm">5 - 30 días</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Satisfacción garantizada o reintegro total</p>
+</div>
+</div>
+<div class="h-6 w-6 rounded-full flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Radicación Step-by-Step Form -->
+<section class="flex flex-col space-y-4 rounded-xl bg-surface-container-lowest p-4 shadow-sm">
+<div class="flex items-center justify-between pb-1">
+<div>
+<span class="font-label-sm text-label-sm font-bold text-secondary uppercase tracking-wider">Paso a paso guiado</span>
+<h3 class="font-title-md text-title-md text-on-surface font-bold">Radicar Solicitud Formal</h3>
+</div>
+<span class="flex h-8 w-8 items-center justify-center rounded-full bg-surface-container text-primary font-bold text-label-sm">3/3</span>
+</div>
+<!-- 1. Product Selector -->
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1.5">
+<span class="flex h-5 w-5 items-center justify-center rounded-full bg-primary text-on-primary text-[10px]">1</span>
+        Selecciona el electrodoméstico afectado
+      </label>
+<button class="w-full flex items-center justify-between p-3 rounded-lg bg-surface-container-low text-left active:bg-surface-container transition-colors min-h-[52px]" id="selected-product-btn" onclick="toggleProductSheet()" type="button">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-md bg-surface-container-highest overflow-hidden shrink-0 flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="Modern stainless steel front loading washing machine smart home appliance clean showroom background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjWl8u33lHuEdwFAcT9_nikNFheKTOukiIcrQNR3pL5FeOfJTxBYCEkMuySlGaL3-IXMDaPmHMDDbMLiJJjBaLBZki6Nc8Uvq1Q1dKgNr0i8Wu0JXlxGkZ1nh5tSq6emmUaCX0M9_a163OcYVtboTYuohAAjp1wJ4vu4x4kxIlLby_T6k22NhFPjFnIERKp8dlgqOyXdGaxl8883jxNdeOPz9F8SdqEBRnpHrI02mj"/>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-on-surface truncate font-medium" id="selected-product-title">Lavadora Inteligente LG TurboWash 20kg</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="selected-product-order">Pedido #EH-84920 · Entregado el 22 Oct</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary text-[24px]">unfold_more</span>
+</button>
+<!-- Simulated Bottom Sheet Drawer for Products -->
+<div class="hidden flex-col space-y-2 mt-2 p-2 bg-surface-container rounded-lg" id="product-picker-dropdown">
+<span class="font-label-sm text-label-sm text-on-surface-variant px-2 font-medium">Tus compras recientes con garantía activa:</span>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-lowest cursor-pointer active:bg-surface-container-high" onclick="selectProduct('Lavadora Inteligente LG TurboWash 20kg', 'Pedido #EH-84920 · Entregado el 22 Oct')">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-primary text-[20px]">local_laundry_service</span>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md font-semibold text-on-surface truncate">Lavadora LG TurboWash 20kg</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">#EH-84920 · Garantía hasta Oct 2026</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-lowest cursor-pointer active:bg-surface-container-high" onclick="selectProduct('Microondas Whirlpool 1.1 Cu.ft Grill', 'Pedido #EH-71203 · Entregado el 15 Oct')">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">microwave</span>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md font-semibold text-on-surface truncate">Microondas Whirlpool Grill 1.1 Cu.ft</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">#EH-71203 · Garantía hasta Oct 2025</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Cambiar</span>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-lowest cursor-pointer active:bg-surface-container-high" onclick="selectProduct('Refrigerador Samsung French Door 22p3', 'Pedido #EH-68911 · Entregado el 04 Sep')">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">kitchen</span>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md font-semibold text-on-surface truncate">Refrigerador Samsung French Door</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">#EH-68911 · Garantía hasta Sep 2027</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Cambiar</span>
+</div>
+</div>
+</div>
+<!-- 2. Motivo del Reclamo -->
+<div class="space-y-2 pt-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1.5">
+<span class="flex h-5 w-5 items-center justify-center rounded-full bg-primary text-on-primary text-[10px]">2</span>
+        ¿Cuál es el motivo principal?
+      </label>
+<div class="grid grid-cols-1 gap-2">
+<label class="reason-option flex items-center justify-between p-3 rounded-lg bg-surface-container-low cursor-pointer transition-all active:bg-surface-container">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 text-primary accent-primary" name="claim_reason" type="radio" value="damage"/>
+<span class="font-body-md text-body-md text-on-surface font-medium">Llegó con abolladura, golpe o rayón físico</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">broken_image</span>
+</label>
+<label class="reason-option flex items-center justify-between p-3 rounded-lg bg-surface-container-low cursor-pointer transition-all active:bg-surface-container">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary accent-primary" name="claim_reason" type="radio" value="power"/>
+<span class="font-body-md text-body-md text-on-surface font-medium">No enciende o presenta fallo eléctrico</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">power_off</span>
+</label>
+<label class="reason-option flex items-center justify-between p-3 rounded-lg bg-surface-container-low cursor-pointer transition-all active:bg-surface-container">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary accent-primary" name="claim_reason" type="radio" value="parts"/>
+<span class="font-body-md text-body-md text-on-surface font-medium">Piezas, manuales o accesorios faltantes</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">extension</span>
+</label>
+<label class="reason-option flex items-center justify-between p-3 rounded-lg bg-surface-container-low cursor-pointer transition-all active:bg-surface-container">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary accent-primary" name="claim_reason" type="radio" value="wrong"/>
+<span class="font-body-md text-body-md text-on-surface font-medium">Producto incorrecto / no corresponde al pedido</span>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">inventory_2</span>
+</label>
+</div>
+</div>
+<!-- 3. Evidencia Fotográfica y Video -->
+<div class="space-y-2 pt-1">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1.5">
+<span class="flex h-5 w-5 items-center justify-center rounded-full bg-primary text-on-primary text-[10px]">3</span>
+          Evidencia fotográfica o empaque
+        </label>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="photo-count">2 de 4 subidas</span>
+</div>
+<!-- Quick Action Photo Buttons -->
+<div class="grid grid-cols-2 gap-2">
+<button class="min-h-[48px] px-3 py-2.5 rounded-lg bg-surface-container-high text-primary flex items-center justify-center gap-2 active:bg-primary-fixed font-label-md text-label-md font-semibold transition-all" onclick="mockAddPhoto()" type="button">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+<span>Tomar foto ahora</span>
+</button>
+<button class="min-h-[48px] px-3 py-2.5 rounded-lg bg-surface-container text-on-surface flex items-center justify-center gap-2 active:bg-surface-container-high font-label-md text-label-md font-semibold transition-all" onclick="mockAddPhoto()" type="button">
+<span class="material-symbols-outlined text-[20px]">photo_library</span>
+<span>Subir de galería</span>
+</button>
+</div>
+<!-- Photo Previews Grid -->
+<div class="grid grid-cols-4 gap-2 pt-1">
+<div class="relative aspect-square rounded-lg overflow-hidden bg-surface-container shadow-sm group">
+<img class="w-full h-full object-cover" data-alt="Close up photography of damaged outer cardboard box packaging of large household electronic appliance showing clear dent" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbT4OdMxwX9vS0qHeQwDFw6SBvwDfjg9O0IH-9TgEATstuBR0Y7zdZZ_k-63Q8S7gZ6XMg6QHn2OLXWZoxPnUl-ikD4ojIh0DRh7zJ-hQK37CBcFS_GqkhEqi89chTjzqck8RxuBppjI86WU8hYFzcn1lPwtVosbYjo0blXodPZ804s_UE4VX-B8ASLFyq9UQH-ONirtgIgPh2TDlkg2Yk6rGI0pc5YMrR4jToUYeY"/>
+<button class="absolute top-1 right-1 w-5 h-5 rounded-full bg-on-surface/70 text-surface flex items-center justify-center text-[12px]" type="button">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<div class="absolute bottom-0 inset-x-0 bg-primary/70 py-0.5 text-center">
+<span class="text-[9px] text-on-primary font-bold tracking-tight">EMPAQUE</span>
+</div>
+</div>
+<div class="relative aspect-square rounded-lg overflow-hidden bg-surface-container shadow-sm group">
+<img class="w-full h-full object-cover" data-alt="Close up photo of scratch and scuff mark on brushed silver metal washing machine side panel natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBj6jXakvIi7uEWsh7TubsV-KkPGhJYbw87F0Qi_uaAHF-MlxWBkXBWz68hOkSYD6z28nOmtO8Ry7Ni3rE896dU_lrHoIzRr-Er2OayHZ35RwPtGNk3bgANnGMGbJN9ltU9NKNCUbTB0j380eqh-TwIISxjaPNE2VQifRIlctHYNhEEV4EepdTrIRKBrOk3RoMgbgO822keCXA2fnlMlCzryztvVn_IK7AbzY6lz95"/>
+<button class="absolute top-1 right-1 w-5 h-5 rounded-full bg-on-surface/70 text-surface flex items-center justify-center text-[12px]" type="button">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+<div class="absolute bottom-0 inset-x-0 bg-primary/70 py-0.5 text-center">
+<span class="text-[9px] text-on-primary font-bold tracking-tight">DETALLE</span>
+</div>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container-low flex flex-col items-center justify-center cursor-pointer active:bg-surface-container text-on-surface-variant" onclick="mockAddPhoto()">
+<span class="material-symbols-outlined text-[22px] text-primary">add_circle</span>
+<span class="font-label-sm text-[10px] mt-1 text-center font-medium leading-none">Foto 3</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container-low flex flex-col items-center justify-center cursor-pointer active:bg-surface-container text-on-surface-variant" onclick="mockAddPhoto()">
+<span class="material-symbols-outlined text-[22px] text-primary">add_circle</span>
+<span class="font-label-sm text-[10px] mt-1 text-center font-medium leading-none">Foto 4</span>
+</div>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant leading-tight">
+        Tip: Asegúrate de mostrar la etiqueta de número de serie y la caja exterior para procesar el reclamo en menos de 24 horas.
+      </p>
+</div>
+<!-- 4. Descripción del Problema -->
+<div class="space-y-1.5 pt-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1.5">
+<span class="flex h-5 w-5 items-center justify-center rounded-full bg-primary text-on-primary text-[10px]">4</span>
+        Descripción detallada
+      </label>
+<div class="relative">
+<textarea class="w-full rounded-lg bg-surface-container-low p-3 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container transition-all resize-none" placeholder="Describe brevemente qué ocurrió con el electrodoméstico al desembalarlo o encenderlo..." rows="3">Al retirar el plástico protector frontal noté una hendidura en la esquina superior izquierda del panel digital y no emite sonido al enchufarse.</textarea>
+</div>
+</div>
+<!-- 5. Solución Deseada -->
+<div class="space-y-2 pt-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1.5">
+<span class="flex h-5 w-5 items-center justify-center rounded-full bg-primary text-on-primary text-[10px]">5</span>
+        ¿Qué solución prefieres?
+      </label>
+<div class="space-y-2">
+<label class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low cursor-pointer active:bg-surface-container">
+<input checked="" class="mt-0.5 w-4 h-4 text-secondary accent-secondary" name="desired_outcome" type="radio" value="replace"/>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">Reemplazo inmediato por un producto nuevo</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Te enviamos una unidad sellada y recogemos la averiada sin costo.</span>
+</div>
+</label>
+<label class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low cursor-pointer active:bg-surface-container">
+<input class="mt-0.5 w-4 h-4 text-secondary accent-secondary" name="desired_outcome" type="radio" value="repair"/>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">Reparación técnica oficial a domicilio</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Un técnico certificado por la marca asiste a tu hogar.</span>
+</div>
+</label>
+<label class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low cursor-pointer active:bg-surface-container">
+<input class="mt-0.5 w-4 h-4 text-secondary accent-secondary" name="desired_outcome" type="radio" value="refund"/>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold">Reembolso total del dinero</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Reintegro directo al medio de pago original en 48-72 horas.</span>
+</div>
+</label>
+</div>
+</div>
+</section>
+<!-- Submit Action Button CTA -->
+<div class="flex flex-col space-y-2">
+<button class="w-full min-h-[52px] rounded-xl bg-secondary-container text-on-secondary-container font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-all" onclick="submitClaim()" type="button">
+<span class="material-symbols-outlined text-[22px]">send</span>
+<span>Radicar Solicitud de Devolución / Garantía</span>
+</button>
+<div class="flex items-center justify-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-tertiary">lock</span>
+<span class="font-label-sm text-label-sm">Recibirás confirmación por WhatsApp y correo electrónico</span>
+</div>
+</div>
+<!-- Active Tickets / Casos en trámite -->
+<section class="flex flex-col space-y-3 pt-1">
+<div class="flex items-center justify-between px-0.5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">assignment_turned_in</span>
+<h3 class="font-title-sm text-title-sm text-on-surface font-bold">Mis Reclamos y Solicitudes en Trámite</h3>
+</div>
+<span class="font-label-sm text-label-sm font-semibold text-primary">1 Activo</span>
+</div>
+<!-- Active Ticket Card -->
+<div class="rounded-xl bg-surface-container-lowest p-4 shadow-sm space-y-3">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm text-primary font-bold">Ticket #REC-4091</span>
+<span class="rounded-full bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="h-1.5 w-1.5 rounded-full bg-secondary animate-pulse"></span>
+              En Progreso
+            </span>
+</div>
+<span class="font-body-md text-body-md text-on-surface font-medium mt-0.5">Revisión técnica por fuga en manguera presurizada</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Lavavajillas Bosch Serie 4 Inox</span>
+</div>
+<div class="h-10 w-10 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">engineering</span>
+</div>
+</div>
+<!-- Schedule Callout Box -->
+<div class="flex items-center gap-3 p-3 rounded-lg bg-surface-container-low">
+<div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-tertiary-container text-on-tertiary-container">
+<span class="material-symbols-outlined text-[20px]">calendar_clock</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-tertiary font-bold">CITA AGENDADA A DOMICILIO</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold truncate">Técnico Carlos M. · 28 de Octubre, 10:00 AM</span>
+</div>
+</div>
+<!-- Actions for Ticket -->
+<div class="flex items-center justify-between pt-1">
+<button class="text-primary font-label-md text-label-md font-semibold flex items-center gap-1 active:opacity-75" type="button">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Contactar Técnico</span>
+</button>
+<button class="text-on-surface-variant font-label-md text-label-md font-medium flex items-center gap-1 active:opacity-75" type="button">
+<span>Ver Bitácora</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Help & WhatsApp Direct Support -->
+<div class="rounded-xl bg-surface-container p-3.5 flex items-center justify-between">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">support_agent</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold truncate">¿Dudas con tu número de serie?</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Escríbele a nuestro especialista en WhatsApp</span>
+</div>
+</div>
+<a class="shrink-0 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-primary font-label-md text-label-md font-bold shadow-sm active:bg-surface-container-high transition-colors" href="#">
+      Chatear
+    </a>
+</div>
+</div>
+<script>
+  function toggleProductSheet() {
+    const dropdown = document.getElementById('product-picker-dropdown');
+    dropdown.classList.toggle('hidden');
+    dropdown.classList.toggle('flex');
+  }
+
+  function selectProduct(title, order) {
+    document.getElementById('selected-product-title').innerText = title;
+    document.getElementById('selected-product-order').innerText = order;
+    toggleProductSheet();
+  }
+
+  function selectQuickType(type) {
+    const cards = document.querySelectorAll('.quick-card');
+    cards.forEach(card => card.classList.remove('bg-surface-container-high'));
+    
+    const target = document.getElementById('card-' + type);
+    if(target) {
+      target.classList.add('bg-surface-container-high');
+    }
+  }
+
+  function mockAddPhoto() {
+    const countEl = document.getElementById('photo-count');
+    if (countEl) {
+      countEl.innerText = '3 de 4 subidas';
+      countEl.classList.add('text-primary', 'font-bold');
+    }
+  }
+
+  function submitClaim() {
+    alert('¡Solicitud Radicada con Éxito!\n\nNúmero de radicado asignado: #REC-5182\nHemos enviado la confirmación y detalles del seguimiento a tu WhatsApp.');
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.06)]" data-active-classes="text-primary [&amp;_.active-indicator]:bg-surface-container-high [&amp;_.active-indicator]:text-primary"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[54px] min-h-[48px] py-1 text-on-surface-variant transition-colors" data-path="inicio" href="#"><span class="active-indicator flex items-center justify-center w-12 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">storefront</span></span><span class="font-label-sm text-label-sm mt-0.5">Inicio</span></a><a class="flex flex-col items-center justify-center min-w-[54px] min-h-[48px] py-1 text-on-surface-variant transition-colors" data-path="catalogo" href="#"><span class="active-indicator flex items-center justify-center w-12 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">grid_view</span></span><span class="font-label-sm text-label-sm mt-0.5">Catálogo</span></a><a class="flex flex-col items-center justify-center min-w-[54px] min-h-[48px] py-1 text-on-surface-variant transition-colors" data-path="mis-pedidos" href="#"><span class="active-indicator flex items-center justify-center w-12 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">local_shipping</span></span><span class="font-label-sm text-label-sm mt-0.5">Mis Pedidos</span></a><a class="flex flex-col items-center justify-center min-w-[54px] min-h-[48px] py-1 text-on-surface-variant transition-colors" data-path="garantias-y-soporte" href="#"><span class="active-indicator flex items-center justify-center w-12 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">verified_user</span></span><span class="font-label-sm text-label-sm mt-0.5">Garantías</span></a><a class="flex flex-col items-center justify-center min-w-[54px] min-h-[48px] py-1 text-on-surface-variant transition-colors" data-path="perfil" href="#"><span class="active-indicator flex items-center justify-center w-12 h-7 rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">person</span></span><span class="font-label-sm text-label-sm mt-0.5">Perfil</span></a></div></nav></body></html>

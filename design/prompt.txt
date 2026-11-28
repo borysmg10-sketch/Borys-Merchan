@@ -1,0 +1,35 @@
+Build this multi-screen app with the following navigation flow.
+
+## Prototype Navigation Spec
+
+### Screens
+1. Inicio - ElectroHogar Tienda — Initial Screen
+2. Detalle de Producto - Nevera French Door
+3. Carrito y Proceso de Pago
+4. Mis Pedidos y Seguimiento en Vivo
+5. Garantías, Devoluciones y Reclamos
+
+### Navigation Flow
+- Carrito y Proceso de Pago:
+  - Element (xpath: `//button[@aria-label='Volver']`) → Detalle de Producto - Nevera French Door (push_back transition)
+  - Element (xpath: `//button[contains(., 'Confirmar y Pagar')]`) → Mis Pedidos y Seguimiento en Vivo (push transition)
+- Garantías, Devoluciones y Reclamos:
+  - Element (xpath: `//nav//a[@data-path='inicio']`) → Inicio - ElectroHogar Tienda (none transition)
+  - Element (xpath: `//nav//a[@data-path='mis-pedidos']`) → Mis Pedidos y Seguimiento en Vivo (none transition)
+- Mis Pedidos y Seguimiento en Vivo:
+  - Element (xpath: `//button[contains(., 'Reportar aquí')]`) → Garantías, Devoluciones y Reclamos (push transition)
+  - Element (xpath: `//button[contains(., 'Pedir Garantía')]`) → Garantías, Devoluciones y Reclamos (push transition)
+  - Element (xpath: `//nav//a[@data-path='inicio']`) → Inicio - ElectroHogar Tienda (none transition)
+  - Element (xpath: `//nav//a[@data-path='garantias-y-soporte']`) → Garantías, Devoluciones y Reclamos (none transition)
+- Inicio - ElectroHogar Tienda:
+  - Element (xpath: `//h4[contains(text(), 'Nevera No Frost 400L Inverter')]/ancestor::div[contains(@class, 'group')]`) → Detalle de Producto - Nevera French Door (push transition)
+  - Element (xpath: `//span[contains(text(), 'Ver carrito')]`) → Carrito y Proceso de Pago (push transition)
+  - Element (xpath: `//nav//a[@data-path='mis-pedidos']`) → Mis Pedidos y Seguimiento en Vivo (none transition)
+  - Element (xpath: `//nav//a[@data-path='garantias-y-soporte']`) → Garantías, Devoluciones y Reclamos (none transition)
+  - Element (xpath: `//button[@aria-label='Conocer más sobre garantías']`) → Garantías, Devoluciones y Reclamos (push transition)
+- Detalle de Producto - Nevera French Door:
+  - Element (xpath: `//button[@aria-label='Volver']`) → Inicio - ElectroHogar Tienda (push_back transition)
+  - Element (xpath: `//button[contains(., 'Comprar Ahora')]`) → Carrito y Proceso de Pago (push transition)
+  - Element (xpath: `//button[@aria-label='Añadir al carrito']`) → Carrito y Proceso de Pago (push transition)
+
+Make sure the screen are connected as defined in the navigation flow.
